@@ -1,0 +1,12 @@
+plyfile
+tqdm
+opencv-python
+lpips
+submodules/diff-gaussian-rasterization
+submodules/fused-ssim
+submodules/simple-knn
+submodules/graphdecoviewer
+submodules/diff-gaussian-rasterization-flash-v1
+submodules/diff-gaussian-rasterization-flash-v2
+submodules/fused-loss
+submodules/fused-Rt
